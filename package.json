@@ -1,0 +1,10 @@
+{
+  "name": "pvgdemocollab",
+  "version": "1.0.0",
+  "description": "PVG Demo Collab",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {}
+}
